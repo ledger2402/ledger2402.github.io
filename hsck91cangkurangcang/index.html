@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hsck91仓库_自动化立体仓储解决方案_智能仓储系统公司</title>
+<meta name="description" content="hsck91仓库提供自动化立体仓储、智能货架与WMS系统一体化服务，助力制造与物流企业降本增效，全国交付实施。">
+<meta name="keywords" content="hsck91仓库,自动化仓储,智能立体库,WMS系统,仓储解决方案">
+<meta name="theme-color" content="#123a5e">
+<link rel="canonical" href="https://www.hsck91.com/">
+<style>
+:root{
+  --brand:#123a5e;
+  --brand-2:#1f6fb2;
+  --accent:#e8862f;
+  --ink:#12212e;
+  --muted:#55677a;
+  --line:#dbe4ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --ok:#1a8f61;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(18,58,94,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.72rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--brand)}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:900}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.05rem;color:var(--brand);cursor:pointer
+}
+.site-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;color:var(--ink);font-size:.95rem;font-weight:600
+}
+.site-nav a:hover{background:#eaf2f9;color:var(--brand-2);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 400px at 80% -10%,rgba(31,111,178,.28),transparent 60%),
+    linear-gradient(160deg,#0d2b45 0%,#123a5e 45%,#1a5b93 100%);
+  color:#eaf2f9;padding:4.2rem 0 3.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.14em;
+  text-transform:uppercase;color:#ffd9b3;border:1px solid rgba(255,217,179,.4);
+  padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem
+}
+h1{font-size:clamp(1.8rem,4.1vw,2.85rem);line-height:1.28;margin:.2rem 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffb673}
+.hero p{color:#c9dced;margin:0 0 1.5rem;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.3rem;border-radius:11px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s
+}
+.btn-primary{background:var(--accent);color:#22160a}
+.btn-primary:hover{background:#f79a44;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf2f9;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);
+  border-radius:18px;padding:.7rem;box-shadow:0 20px 50px rgba(0,0,0,.25)
+}
+.hero-figure img{border-radius:12px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2.4rem}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.85rem 1rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:#ffb673;line-height:1.3}
+.hero-stats span{font-size:.83rem;color:#b9d0e3}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:.2rem 0 .6rem;color:var(--brand)}
+.section-head p{color:var(--muted);margin:0}
+.tagline{font-size:.8rem;letter-spacing:.16em;color:var(--accent);font-weight:800;text-transform:uppercase}
+.white{background:#fff}
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(18,58,94,.05);transition:.22s
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd5e9}
+.card h3{font-size:1.08rem;margin:.2rem 0 .55rem;color:var(--brand)}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.card .ico{
+  width:44px;height:44px;border-radius:11px;display:grid;place-items:center;
+  background:#eaf2f9;color:var(--brand-2);font-size:1.15rem;font-weight:800;margin-bottom:.7rem
+}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(5,1fr);gap:.9rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem;position:relative}
+.step b{display:block;font-size:1.6rem;color:#cfe0ee;line-height:1}
+.step h3{font-size:1rem;margin:.35rem 0 .4rem;color:var(--brand)}
+.step p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.9rem;font-weight:600;color:var(--muted);cursor:pointer;transition:.18s
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-result{font-size:.88rem;color:var(--muted);margin-left:auto}
+.solution{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.solution img{height:190px;object-fit:cover;width:100%}
+.solution .body{padding:1.2rem}
+.solution .meta{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.solution .actions{display:flex;gap:.6rem;margin-top:.9rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.34rem .7rem;
+  font-size:.83rem;color:var(--muted);cursor:pointer;transition:.18s;font-weight:600
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.mini-btn.on{background:#eaf6ef;border-color:#9fd8bc;color:var(--ok)}
+
+/* article */
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.article h3{margin-top:1.4rem;color:var(--brand);font-size:1.12rem}
+.article p{color:#33506b;font-size:.96rem}
+.article ul{color:#33506b;font-size:.95rem;padding-left:1.2rem}
+.article blockquote{
+  margin:1.2rem 0;padding:.9rem 1.2rem;border-left:4px solid var(--accent);
+  background:#fdf6ef;border-radius:0 10px 10px 0;color:#6a4a25
+}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:700;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q:hover{background:#f3f8fc}
+.faq-q .arrow{transition:.25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.1rem 1rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,#1b5a92 100%);color:#eaf2f9;
+  border-radius:18px;padding:2.4rem;display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:center
+}
+.cta h2{color:#fff;margin:.2rem 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta p{color:#c8dcee;margin:0}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem}
+.form-row input{
+  flex:1 1 200px;padding:.72rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.94rem
+}
+.form-row input::placeholder{color:#a8c3d8}
+.form-msg{font-size:.85rem;color:#ffd9b3;min-height:1.4em;margin-top:.5rem}
+
+/* footer */
+.site-footer{background:#0c2237;color:#a9c1d5;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a{color:#a9c1d5}
+.site-footer a:hover{color:#ffb673}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:#0c2237;color:#fff;
+  padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:200
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(8,24,38,.6);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:150
+}
+.modal.show{display:flex}
+.modal-box{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.modal-box h3{margin:0 0 .7rem;color:var(--brand)}
+.modal-box p{color:var(--muted);font-size:.93rem}
+.modal-box input,.modal-box textarea{
+  width:100%;padding:.66rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.93rem;margin-bottom:.7rem
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:12px;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:.25s;box-shadow:var(--shadow);z-index:120
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.65rem .8rem}
+  .hero{padding:2.6rem 0}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .process{grid-template-columns:1fr 1fr}
+  .hero-stats{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .filter-result{margin-left:0}
+  .article{padding:1.15rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="#top" aria-label="hsck91仓库 官网">
+      <span class="logo-mark">H</span>
+      <span>hsck91仓库</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#advantage">核心优势</a></li>
+        <li><a href="#solutions">解决方案</a></li>
+        <li><a href="#process">实施流程</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">自动化立体仓储 · 智能物流</span>
+        <h1>hsck91仓库：让<em>仓储空间</em>与<em>订单效率</em>同时翻倍</h1>
+        <p>hsck91仓库专注于自动化立体库、智能货架与WMS仓储管理系统的整体交付。从货架结构设计、堆垛机与穿梭车调度，到库存可视化与出入库报表，我们把一套仓库方案拆成可落地、可验证、可持续优化的工程。面向制造、医药、冷链与电商仓配场景，提供从需求诊断到运维陪跑的完整服务。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#solutions">查看解决方案</a>
+          <a class="btn btn-ghost" href="#contact">预约方案沟通</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>累计交付仓库项目</span></div>
+          <div><strong>99.6%</strong><span>系统平均在线可用率</span></div>
+          <div><strong>±2mm</strong><span>货架安装精度控制标准</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=70" width="900" height="620" alt="hsck91仓库自动化立体仓库内部高位货架与堆垛机作业场景" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="advantage" class="white">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Why hsck91</span>
+        <h2>为什么越来越多企业选择 hsck91仓库</h2>
+        <p>仓储改造不是简单地把货架加高，而是把空间、流程、数据与人力重新排列。hsck91仓库以工程思维切入，让每一个仓位的投入都能被量化为搬运距离的缩短、拣选准确率的提升和库存周转的加快。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico">01</div>
+          <h3>空间利用率高</h3>
+          <p>通过立体货架与高位堆垛的组合，同等面积下存储容量显著提升。hsck91仓库在设计阶段会依据物料尺寸、重量与出入库频次完成布位规划，避免出现"高货架用不上"的尴尬。</p>
+        </article>
+        <article class="card">
+          <div class="ico">02</div>
+          <h3>系统软硬协同</h3>
+          <p>WMS、WCS与输送线、穿梭车之间采用统一的数据接口，订单下达到设备执行之间不依赖人工转录。库存变动实时回写，盘点从"停线清点"变为"在线校核"。</p>
+        </article>
+        <article class="card">
+          <div class="ico">03</div>
+          <h3>柔性扩容设计</h3>
+          <p>货架与轨道采用模块化结构，后期可通过增加层数、延长巷道或增配穿梭车完成扩容，原有设施继续沿用，减少重复投资带来的浪费。</p>
+        </article>
+        <article class="card">
+          <div class="ico">04</div>
+          <h3>全周期运维支持</h3>
+          <p>项目上线后提供远程监控、预警诊断与年度巡检，关键部件建立寿命档案。设备异常时依据优先级响应，尽量把停机影响控制在单班次内。</p>
+        </article>
+        <article class="card">
+          <div class="ico">05</div>
+          <h3>安全与合规保障</h3>
+          <p>消防通道、喷淋间距、承重校验与电气防护在图纸阶段即完成校核。hsck91仓库交付资料包含结构计算书与验收记录，便于企业内部审计与外部检查。</p>
+        </article>
+        <article class="card">
+          <div class="ico">06</div>
+          <h3>数据驱动决策</h3>
+          <p>仓储看板呈现库龄分布、周转率、巷道负载与人力工时，管理层可以从数据中判断哪些SKU应调整存放策略，把运营经验沉淀为可复用的规则。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="solutions">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Solutions</span>
+        <h2>hsck91仓库的重点解决方案</h2>
+        <p>不同行业的仓储痛点差异很大。以下方案按场景划分，可点击标签筛选，查看与自身业务更接近的配置思路。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="方案筛选">
+        <button class="chip active" data-filter="all">全部方案</button>
+        <button class="chip" data-filter="manufacture">制造工厂</button>
+        <button class="chip" data-filter="pharma">医药冷链</button>
+        <button class="chip" data-filter="ecom">电商仓配</button>
+        <button class="chip" data-filter="auto">汽车零部件</button>
+        <span class="filter-result" id="filterResult">共 5 个方案</span>
+      </div>
+      <div class="grid g3" id="solutionGrid">
+        <article class="card solution" data-cat="manufacture">
+          <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=700&q=70" alt="制造工厂内自动化立体仓库货架与物料通道" loading="lazy">
+          <div class="body">
+            <span class="meta">制造工厂</span>
+            <h3>原料与半成品立体库</h3>
+            <p>面向多品种、小批量的生产节奏，采用托盘库与料箱库混布，配合线边仓拉动式补料，减少工序间等待。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" data-count="46">👍 有用 <span>46</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card solution" data-cat="pharma">
+          <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=700&q=70" alt="医药冷链仓库温控货架与批次管理区域" loading="lazy">
+          <div class="body">
+            <span class="meta">医药冷链</span>
+            <h3>温控仓与批次追溯</h3>
+            <p>结合温湿度采集、批次效期校验与双人复核流程，实现先进先出与临期预警，满足药品经营质量管理规范要求。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" data-count="38">👍 有用 <span>38</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card solution" data-cat="ecom">
+          <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=700&q=70" alt="电商仓配中心分拣输送线与包裹流转区域" loading="lazy">
+          <div class="body">
+            <span class="meta">电商仓配</span>
+            <h3>高并发订单拣选仓</h3>
+            <p>货到人工作站与播种墙组合，应对大促期间的订单峰值。波次策略可按区域、时效与承运商自动拆分。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" data-count="57">👍 有用 <span>57</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card solution" data-cat="auto">
+          <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=700&q=70" alt="汽车零部件仓库中周转箱与料架排列" loading="lazy">
+          <div class="body">
+            <span class="meta">汽车零部件</span>
+            <h3>多品种料箱化管理</h3>
+            <p>以料箱为最小管理单元，支持序列号与批次双维度追踪。与主机厂JIT排序供货节奏对齐，降低线边库存占用。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" data-count="29">👍 有用 <span>29</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card solution" data-cat="manufacture">
+          <img src="https://images.unsplash.com/photo-1595246140625-573b715d11dc?auto=format&fit=crop&w=700&q=70" alt="重型货架与叉车在制造业成品库内作业" loading="lazy">
+          <div class="body">
+            <span class="meta">制造工厂</span>
+            <h3>成品自动出库与装车</h3>
+            <p>成品下线即绑定托盘码，出库指令联动输送线与月台管理，缩短整车等待时间，减少人工找货造成的错发。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" data-count="33">👍 有用 <span>33</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="white">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Process</span>
+        <h2>hsck91仓库的实施流程</h2>
+        <p>一个立体库项目通常跨越数月，沟通与验收节点清晰，才能保证最终投产效果与设计预期一致。</p>
+      </div>
+      <div class="process">
+        <div class="step"><b>01</b><h3>需求诊断</h3><p>现场测绘、物流动线采样与SKU分析，输出容量与效率测算。</p></div>
+        <div class="step"><b>02</b><h3>方案设计</h3><p>确定货架形式、设备选型与系统架构，形成可评审的图纸与清单。</p></div>
+        <div class="step"><b>03</b><h3>生产制造</h3><p>桁架、横梁与结构件按图纸加工，出厂前完成预装与质检。</p></div>
+        <div class="step"><b>04</b><h3>安装调试</h3><p>分阶段进场安装，精度复核与联调测试同步推进。</p></div>
+        <div class="step"><b>05</b><h3>交付陪跑</h3><p>人员培训、试运行优化与数据校验，直至系统稳定运行。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Insight</span>
+        <h2>关于智能仓储的几点行业观察</h2>
+        <p>仓储升级的决策往往取决于几个关键判断。把这些判断讲清楚，比罗列设备参数更能帮助企业做出合适选择。</p>
+      </div>
+      <div class="article">
+        <p>过去几年，越来越多的中型制造企业开始关注自动化立体仓库，原因并不复杂：土地与厂房租金持续上升，熟练仓管员招聘难度加大，客户对交期的要求也越来越紧。在这种环境下，单纯依靠增加人手和延长工时已经难以支撑增长，仓储环节必须通过结构与系统完成效率跃迁。</p>
+        <h3>先算清账，再谈自动化</h3>
+        <p>一套自动化立体库的投资回收周期，通常取决于存储密度提升带来的面积节省、拣选效率提升带来的人力节省，以及库存准确性提升带来的呆滞损耗下降。hsck91仓库在方案阶段会为企业建立这三条测算线，用具体数字判断项目是否值得推进，而不是先卖设备再解释价值。</p>
+        <h3>系统不是附属品</h3>
+        <p>不少企业对硬件的重视远高于软件，但实际运行中，出入库策略、波次分配、库位分配算法往往决定了设备能力能否被充分释放。一个设计合理的WMS可以让同一套硬件的日均出库量提升两成以上，这也是hsck91仓库坚持软硬件同步规划的原因。</p>
+        <blockquote>仓储效率的提升，往往不是来自某一台更快的设备，而是来自流程里被消除的等待、返工和二次搬运。</blockquote>
+        <h3>柔性比极致更重要</h3>
+        <p>企业的业务结构会变化，SKU会增减，订单形态会从整托出货转向拆零拣选。因此，方案设计中应当为未来留出接口与空间，模块化货架、可扩展的输送段、可插拔的设备控制层，都是让系统跟随业务一起成长的保障。</p>
+        <h3>运维决定长期表现</h3>
+        <p>自动化设备的价值不只体现在上线当天。定期巡检、易损件更换、轨道精度复核与软件版本的持续更新，都会影响三年、五年之后的系统表现。hsck91仓库在交付时同步移交运维手册与备件清单，帮助客户建立自主维护能力。</p>
+        <ul>
+          <li>关注库龄结构与周转率，而不只看总库存量；</li>
+          <li>把安全与消防合规放在设计输入的最前端；</li>
+          <li>让一线操作参与验收，避免"能用"与"好用"脱节；</li>
+          <li>分批投入、分阶段验证，降低一次性决策风险。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="white">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2>hsck91仓库常见问题</h2>
+        <p>项目咨询中最常被问到的问题，整理如下，供前期评估参考。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">自动化立体仓库适合多大面积的企业？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>并非只有大型仓库才适合。通常当企业存在存储密度不足、SKU种类多、拣选频繁或人力成本持续上升的问题时，就可以考虑立体化改造。hsck91仓库会结合现有场地条件与未来三年的业务增量进行评估，并不设定固定的面积门槛。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">改造期间会停仓停产吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>多数项目采用分区分段的实施方式，在保留部分作业能力的前提下推进安装与联调，并通过临时库位与错峰作业减少影响。具体安排会在施工组织方案中明确，尽量把对生产与发货的影响压缩到可控范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">WMS可以和现有的ERP对接吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>可以。hsck91仓库提供标准接口与定制接口两种方式，与主流ERP、MES、TMS之间完成订单、库存与承运信息的双向同步。对接前会完成字段映射与异常处理规则的设计，并安排联调测试。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">设备出现故障时如何响应？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>系统具备远程监控与故障预警能力，异常信息会推送至运维人员。现场故障按优先级响应，常规故障一般在约定时限内到场处理；同时也会协助客户建立备件储备与应急处置预案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">项目大概需要多长时间？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>取决于规模与定制深度。中等规模的立体库项目，从方案确认到试运行通常在数月区间，其中设计评审与设备制造占比较大，安装调试阶段受现场条件影响。hsck91仓库会在项目启动时给出里程碑计划，便于企业内部排期。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <span class="tagline" style="color:#ffb673">Contact</span>
+          <h2>聊聊你的仓库，我们一起算一笔效率账</h2>
+          <p>留下联系方式，hsck91仓库的顾问会在工作时间内与你联系，结合场地条件与业务特征给出初步评估方向。也可以先复制本页链接分享给同事一起讨论。</p>
+          <div class="form-row" style="margin-top:1.1rem">
+            <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+            <button class="btn btn-ghost" id="openSubmit">提交需求</button>
+          </div>
+        </div>
+        <form id="contactForm" novalidate>
+          <label for="phone" style="display:block;font-size:.86rem;color:#c8dcee;margin-bottom:.35rem">联系电话</label>
+          <div class="form-row">
+            <input id="phone" name="phone" type="tel" placeholder="请输入手机号" autocomplete="tel">
+            <button class="btn btn-primary" type="submit">预约沟通</button>
+          </div>
+          <div class="form-msg" id="formMsg" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>hsck91仓库</h4>
+        <p style="font-size:.9rem;margin:.2rem 0 0">面向制造、医药、电商与汽车零部件领域的自动化立体仓储服务商，提供货架结构设计、设备集成、WMS系统与长期运维支持。</p>
+      </div>
+      <div>
+        <h4>解决方案</h4>
+        <ul>
+          <li><a href="#solutions">制造工厂立体库</a></li>
+          <li><a href="#solutions">医药冷链温控仓</a></li>
+          <li><a href="#solutions">电商仓配拣选线</a></li>
+          <li><a href="#solutions">汽车零部件料箱库</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <ul>
+          <li><a href="#advantage">核心优势</a></li>
+          <li><a href="#process">实施流程</a></li>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系咨询</h4>
+        <ul>
+          <li>服务热线：400-000-9191</li>
+          <li>邮箱：service@hsck91.com</li>
+          <li>工作时间：周一至周六 9:00-18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 hsck91仓库 版权所有 · 自动化仓储与智能物流解决方案</span>
+      <span>关键词：hsck91仓库 · 自动化立体库 · 智能仓储系统</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提交仓储需求</h3>
+    <p>简要说明你的仓库面积、SKU规模与主要痛点，我们会优先安排顾问回访。</p>
+    <textarea id="modalText" rows="4" placeholder="例如：现有仓库约3000平方米，SKU约800个，拣选效率偏低……"></textarea>
+    <div style="display:flex;gap:.6rem;justify-content:flex-end">
+      <button class="mini-btn" id="modalCancel">取消</button>
+      <button class="btn btn-primary" id="modalSend" style="padding:.5rem 1rem">发送需求</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show')},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){siteNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* 方案筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('#solutionGrid .solution');
+  var result=document.getElementById('filterResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active')});
+      chip.classList.add('active');
+      var f=chip.dataset.filter, count=0;
+      items.forEach(function(it){
+        var match=(f==='all'||it.dataset.cat===f);
+        it.style.display=match?'':'none';
+        if(match)count++;
+      });
+      result.textContent='共 '+count+' 个方案';
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        span.textContent=n-1;
+      }else{
+        btn.classList.add('on');
+        span.textContent=n+1;
+      }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，可分享给同事')});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制，可分享给同事')}catch(e){showToast('复制失败，请手动复制地址栏链接')}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 表单校验 */
+  var form=document.getElementById('contactForm');
+  var msg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var phone=document.getElementById('phone').value.trim();
+    if(/^1[3-9]\d{9}$/.test(phone)){
+      msg.textContent='提交成功，顾问将在工作时间内与你联系。';
+      msg.style.color='#ffd9b3';
+      form.reset();
+    }else{
+      msg.textContent='请输入正确的11位手机号码。';
+      msg.style.color='#ffb3a3';
+    }
+  });
+
+  /* 需求弹窗 */
+  var modal=document.getElementById('submitModal');
+  document.getElementById('openSubmit').addEventListener('click',function(){
+    modal.classList.add('show');
+    document.getElementById('modalText').focus();
+  });
+  document.getElementById('modalCancel').addEventListener('click',function(){modal.classList.remove('show')});
+  document.getElementById('modalSend').addEventListener('click',function(){
+    var t=document.getElementById('modalText').value.trim();
+    if(t.length<5){showToast('请补充更多需求细节');return;}
+    modal.classList.remove('show');
+    document.getElementById('modalText').value='';
+    showToast('需求已提交，感谢你的信任');
+  });
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('show')});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modal.classList.remove('show')});
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show')}else{toTop.classList.remove('show')}
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+
+  /* 导航高亮 */
+  var sections=['top','advantage','solutions','process','insight','faq','contact'];
+  var navLinks=document.querySelectorAll('.site-nav a');
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140, current='top';
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el&&el.offsetTop<=pos)current=id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"hsck91仓库",
+  "url":"https://www.hsck91.com/",
+  "description":"hsck91仓库提供自动化立体仓储、智能货架与WMS系统一体化服务，助力制造与物流企业降本增效。",
+  "email":"service@hsck91.com",
+  "telephone":"400-000-9191",
+  "foundingDate":"2014",
+  "areaServed":"CN",
+  "knowsAbout":["自动化立体仓库","智能仓储系统","WMS仓储管理","智能货架"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"hsck91仓库",
+  "url":"https://www.hsck91.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.hsck91.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
